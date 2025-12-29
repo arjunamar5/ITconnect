@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-dark-border;
+  }
+  
+  body {
+    @apply bg-dark-bg text-white font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-mono;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-dark-card/80 backdrop-blur-md border border-dark-border/50;
+  }
+  
+  .glass-strong {
+    @apply bg-dark-card/90 backdrop-blur-lg border border-dark-border;
+  }
+  
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-neon-blue to-neon-purple 
+           text-white font-mono font-semibold rounded-lg
+           hover:shadow-glow-purple hover:scale-105
+           transition-all duration-300;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 bg-dark-card border border-neon-cyan/50
+           text-neon-cyan font-mono font-semibold rounded-lg
+           hover:shadow-glow-cyan hover:border-neon-cyan
+           transition-all duration-300;
+  }
+  
+  .card-glow {
+    @apply hover:shadow-glow-cyan hover:border-neon-cyan/50
+           transition-all duration-300;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-neon-cyan via-neon-purple to-neon-pink;
+  }
+}
+
