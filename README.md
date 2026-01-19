@@ -1,6 +1,7 @@
 # ITconnect - Tech Events & Knowledge Sharing Platform
 
 A modern, full-stack web application for tech enthusiasts to discover events, share knowledge, and network.
+Access my website: 1) https://itconnect-azure.vercel.app/
 
 ## Tech Stack
 
